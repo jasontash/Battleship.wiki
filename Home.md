@@ -7,7 +7,7 @@ Members:
 * Maddy Cochrane - 9993908
 * Jason Tash - 2071436
 * Sana Shoghi - 7663900
-* Mazen Gazaz - 
+* Mazen Gazaz - 4938887
 
 ##Overview of the Gameplay
 
