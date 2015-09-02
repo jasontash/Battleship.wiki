@@ -51,25 +51,3 @@ The final option on the main menu is the quit option which will close the progra
 3. If you get a hit, place a red mark on the tile you selected on your secondary grid
 4. If you get a miss, place a white mark on the tile you selected on your secondary grid
 5. The winner is the player who destroys all the opponents boats before the other does the same
-
-##Assets
-
-####Images: 
-* A graphic is needed for each type of boat (aircraft carrier - 5 spaces, battleship - 4 spaces, submarine - 3 spaces, patrol boat - 2 spaces)
-* Background tiles (water)
-* Hit animation (explosion played over the top of tile location)
-* Miss animation (splash of water played over tile location)
-* Win banner
-* Lose banner
-* Menu buttons and slider graphics
-* Background screens for all menu and information pages
-
-####Sounds
-* Hit sound
-* Miss sound
-* Boat sinking sound
-* Win sound
-* Lose sound
-* Firing sound (for when player selects and confirms a tile to shoot at)
-* Button click sound
-
