@@ -16,12 +16,6 @@ Seek out your enemy's battleships and sink their fleet in the console game based
 Created in a style reminiscent of the childhood favourite, filled with chunky plastic boards and bright colours.
 Includes sounds like explosions and splashes to add a more real life feel to the game.
 
-##Game flow 
-
-This diagram shows a basic outline of how the player will navigate the game.
-
-[[images/flowDiagram.png]]
-
 ##User Interface Details
 
 The start screen will display the name of the game (Battleships) in a similar style to the logo for the original game (but obviously not infringing on copyright).   
