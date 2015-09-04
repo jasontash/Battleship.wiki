@@ -6,4 +6,3 @@
 - Naming Conventions
 - Layout Conventions
 - Commenting Conventions
--  
