@@ -29,17 +29,3 @@ Includes sounds like explosions and splashes to add a more real life feel to the
 3. If you get a hit, place a red mark on the tile you selected on your secondary grid
 4. If you get a miss, place a white mark on the tile you selected on your secondary grid
 5. The winner is the player who destroys all the opponents boats before the other does the same
-
-
-####List of Files:
-* bin: compiled files are placed in this folder
-* lib: this folder contains other libraries accessible when programming
-* Resources: this folder holds fonts, sounds, images, animations etc used within the program
-* src: source code is in this folder
-* tmp: temporary data is written to this folder when needed
-* build.sh: this script is used to compile the program
-* clean.sh: this file does its best to eradicate traces of a Grenade run 
-* contributors: a list of names of the contributors of the project
-* out.log: a log file which logs errors during the compiling process
-* README.md: read me file
-* run.sh: the script runs the compiled program
